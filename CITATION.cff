@@ -1,0 +1,23 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Goal-Setting-Theory.Offspring
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Moli
+  - given-names: Josef
+  - given-names: Natalia
+  - given-names: Leo
+repository-code: >-
+  https://github.com/moling-zhou/Goal-Setting-Theory-offspring-
+abstract: >-
+  This project aims at formalizing and testing the Goal
+  setting Theory.
+license: CC0-1.0
+commit: Entwurf
+version: 0.1.0
+date-released: '2026-12-11'
