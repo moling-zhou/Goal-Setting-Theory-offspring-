@@ -18,6 +18,7 @@
         </mxCell>
         <mxCell id="qgkXvZfju_mGziv8IbaF-9" edge="1" parent="1" source="qgkXvZfju_mGziv8IbaF-8" style="endArrow=blockThin;html=1;rounded=0;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;strokeWidth=2;endFill=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="qgkXvZfju_mGziv8IbaF-1" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;c &amp;gt; 0&lt;/font&gt;">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="395" as="sourcePoint" />
             <mxPoint x="510" y="395" as="targetPoint" />
           </mxGeometry>
         </mxCell>
